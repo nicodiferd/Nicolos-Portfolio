@@ -32,8 +32,6 @@
   <!-- Preconnect to external domains -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
   
   <!-- Early theme to prevent flash -->
   <script>
@@ -58,20 +56,17 @@
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="styles/base/variables.css?v=redesign-4">
-  <link rel="stylesheet" href="styles/base/base.css?v=redesign-4">
-  <link rel="stylesheet" href="styles/components/navigation.css?v=redesign-4">
-  <link rel="stylesheet" href="styles/components/hero.css?v=redesign-4">
-  <link rel="stylesheet" href="styles/components/card.css?v=redesign-4">
-  <link rel="stylesheet" href="styles/components/effects.css?v=redesign-4">
-  <link rel="stylesheet" href="styles/components/notifications.css?v=redesign-4">
-  <link rel="stylesheet" href="styles/components/sections.css?v=redesign-4">
-  <link rel="stylesheet" href="styles/components/detail.css?v=redesign-4">
-  <link rel="stylesheet" href="styles/main.css?v=redesign-4">
+  <link rel="stylesheet" href="styles/base/variables.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/base/base.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/navigation.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/hero.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/card.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/effects.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/notifications.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/sections.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/detail.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/main.css?v=redesign-5">
   <link rel="canonical" href="https://nicolod.org/">
   
   <!-- Critical inline styles for immediate visibility -->
@@ -201,7 +196,7 @@
     <div class="navigation__mobile-header">
       <span class="navigation__brand">ND</span>
       <button class="navigation__toggle" aria-label="Close menu" aria-controls="mobileMenu" aria-expanded="false">
-        <i class="fas fa-times"></i>
+        <svg class="icon" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-times"></use></svg>
       </button>
     </div>
     <ul class="navigation__mobile-menu">
@@ -242,7 +237,7 @@
         <div class="hero__actions">
           <a href="#projects" class="btn btn--primary" data-magnetic><span>View work</span></a>
           <a href="#contact" class="btn btn--secondary" data-magnetic><span>Get in touch</span></a>
-          <a href="/resume.pdf" class="btn btn--ghost" target="_blank" rel="noopener"><span>Resume</span><i class="fas fa-arrow-up-right-from-square"></i></a>
+          <a href="/resume.pdf" class="btn btn--ghost" target="_blank" rel="noopener"><span>Resume</span><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-up-right-from-square"></use></svg></a>
         </div>
       </div>
       <aside class="hero__aside">
@@ -256,10 +251,10 @@
       </aside>
     </div>
     <div class="container focus-tiles">
-      <a class="focus-tile" href="#experience"><i class="fas fa-shield-halved"></i><span>Cybersecurity</span></a>
-      <a class="focus-tile" href="#experience"><i class="fas fa-database"></i><span>Data &amp; ML</span></a>
-      <a class="focus-tile" href="#projects"><i class="fas fa-robot"></i><span>AI &amp; Automation</span></a>
-      <a class="focus-tile" href="#projects"><i class="fas fa-layer-group"></i><span>Apps &amp; Homelab</span></a>
+      <a class="focus-tile" href="#experience"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-shield-halved"></use></svg><span>Cybersecurity</span></a>
+      <a class="focus-tile" href="#experience"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-database"></use></svg><span>Data &amp; ML</span></a>
+      <a class="focus-tile" href="#projects"><svg class="icon" viewBox="0 0 640 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-robot"></use></svg><span>AI &amp; Automation</span></a>
+      <a class="focus-tile" href="#projects"><svg class="icon" viewBox="0 0 576 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-layer-group"></use></svg><span>Apps &amp; Homelab</span></a>
     </div>
   </section>
   
@@ -391,7 +386,7 @@
               <div><dt>FORMAT</dt><dd>Year-long team capstone</dd></div>
               <div><dt>RESULT</dt><dd>Best in Lab</dd></div>
             </dl>
-            <div class="proj-card__links"><a class="proj-card__link" href="/flora">View project <i class="fas fa-arrow-right"></i></a></div>
+            <div class="proj-card__links"><a class="proj-card__link" href="/flora">View project <svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-right"></use></svg></a></div>
           </div>
         </article>
 
@@ -408,7 +403,7 @@
               <div><dt>BACKUPS</dt><dd>Weekly, PBS + restic</dd></div>
               <div><dt>AS OF</dt><dd>October 26, 2026</dd></div>
             </dl>
-            <div class="proj-card__links"><a class="proj-card__link" href="/homelab">Explore setup <i class="fas fa-arrow-right"></i></a></div>
+            <div class="proj-card__links"><a class="proj-card__link" href="/homelab">Explore setup <svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-right"></use></svg></a></div>
           </div>
         </article>
 
@@ -422,7 +417,7 @@
             <h3 class="proj-card__title">Bandit</h3>
             <p class="proj-card__desc">Co-founded a student transportation LLC in San Luis Obispo in early 2024. Built the app, ran operations, and wound it down in September 2025 after plenty of hard lessons.</p>
             <div class="chips"><span class="chip">Startup</span><span class="chip">iOS</span><span class="chip">Operations</span></div>
-            <div class="proj-card__links"><a class="proj-card__link" href="/bandit">Read the story <i class="fas fa-arrow-right"></i></a></div>
+            <div class="proj-card__links"><a class="proj-card__link" href="/bandit">Read the story <svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-right"></use></svg></a></div>
           </div>
         </article>
 
@@ -437,8 +432,8 @@
             <p class="proj-card__desc">Personal finance web app I build, live at zedi.dev. Checking, cards, Venmo and receipts in one place, free with the files your bank already gives you. Pro ($5 a month or $48 a year) adds read-only bank sync through Plaid and unlimited receipt scans. Built with Rust and Axum on Postgres row-level security, Claude for receipts, and an agentic Claude Code workflow.</p>
             <div class="chips"><span class="chip">Rust</span><span class="chip">Next.js</span><span class="chip">Postgres RLS</span><span class="chip">Claude</span><span class="chip">Claude Code</span></div>
             <div class="proj-card__links">
-              <a class="proj-card__link" href="/zedi">Overview &amp; pages <i class="fas fa-arrow-right"></i></a>
-              <a class="proj-card__link" href="https://zedi.dev" target="_blank" rel="noopener noreferrer">Live site <i class="fas fa-arrow-up-right-from-square"></i></a>
+              <a class="proj-card__link" href="/zedi">Overview &amp; pages <svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-right"></use></svg></a>
+              <a class="proj-card__link" href="https://zedi.dev" target="_blank" rel="noopener noreferrer">Live site <svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-up-right-from-square"></use></svg></a>
             </div>
           </div>
         </article>
@@ -456,7 +451,7 @@
               <div><dt>AT-BATS MODELED</dt><dd>1,066,558</dd></div>
               <div><dt>TESTS COLLECTED</dt><dd>1,282</dd></div>
             </dl>
-            <div class="proj-card__links"><a class="proj-card__link" href="/bblmlp">Case study <i class="fas fa-arrow-right"></i></a></div>
+            <div class="proj-card__links"><a class="proj-card__link" href="/bblmlp">Case study <svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-right"></use></svg></a></div>
           </div>
         </article>
 
@@ -473,7 +468,7 @@
               <div><dt>OCR GENERATION</dt><dd>~260 tok/s</dd></div>
               <div><dt>RECEIPT BASELINE</dt><dd>89 photos, 20.2 s mean</dd></div>
             </dl>
-            <div class="proj-card__links"><a class="proj-card__link" href="/local-llms">Field notes <i class="fas fa-arrow-right"></i></a></div>
+            <div class="proj-card__links"><a class="proj-card__link" href="/local-llms">Field notes <svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-right"></use></svg></a></div>
           </div>
         </article>
         <!-- Wedge -->
@@ -484,7 +479,7 @@
             <p class="proj-card__url">wedge-golf.dev</p>
             <p class="proj-card__desc">My brother Donato's iPhone golf app: shot tracking, money games, and GHIN handicap sync. It's his project, and I'm a contributor on the codebase.</p>
             <div class="chips"><span class="chip">iOS</span><span class="chip">Golf</span></div>
-            <div class="proj-card__links"><a class="proj-card__link" href="https://wedge-golf.dev" target="_blank" rel="noopener noreferrer">Visit <i class="fas fa-arrow-up-right-from-square"></i></a></div>
+            <div class="proj-card__links"><a class="proj-card__link" href="https://wedge-golf.dev" target="_blank" rel="noopener noreferrer">Visit <svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-up-right-from-square"></use></svg></a></div>
           </div>
         </article>
 
@@ -520,7 +515,7 @@
             <p class="proj-card__url">anthony.diferdinando.com</p>
             <p class="proj-card__desc">Designed and built my brother Anthony's mechanical-engineering portfolio.</p>
             <div class="chips"><span class="chip">React</span><span class="chip">Vite</span><span class="chip">Design</span></div>
-            <div class="proj-card__links"><a class="proj-card__link" href="https://anthony.diferdinando.com" target="_blank" rel="noopener noreferrer">Visit <i class="fas fa-arrow-up-right-from-square"></i></a></div>
+            <div class="proj-card__links"><a class="proj-card__link" href="https://anthony.diferdinando.com" target="_blank" rel="noopener noreferrer">Visit <svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-up-right-from-square"></use></svg></a></div>
           </div>
         </article>
 
@@ -634,9 +629,9 @@
     <div class="container footer__container">
       <p class="footer__text">NICOLO DIFERDINANDO / CAL POLY SLO '26 &middot; SAN DIEGO, CA</p>
       <div class="footer__socials">
-        <a href="https://github.com/nicodiferd" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/nicolo-diferdinando/" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-        <a href="mailto:nicodiferd@gmail.com" class="footer__social" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/nicodiferd" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="GitHub"><svg class="icon" viewBox="0 0 496 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-github"></use></svg></a>
+        <a href="https://www.linkedin.com/in/nicolo-diferdinando/" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-linkedin"></use></svg></a>
+        <a href="mailto:nicodiferd@gmail.com" class="footer__social" aria-label="Email"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-envelope"></use></svg></a>
       </div>
     </div>
   </footer>
@@ -644,6 +639,6 @@
   
   
   <!-- Scripts -->
-  <script type="module" src="js/app.js?v=redesign-4"></script>
+  <script type="module" src="js/app.js?v=redesign-5"></script>
 </body>
 </html>

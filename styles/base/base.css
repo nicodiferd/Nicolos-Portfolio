@@ -231,6 +231,17 @@ main[tabindex="-1"]:focus {
   }
 }
 
+/* Icons: inline SVG <use> of images/icons-v1.svg (Font Awesome Free subset).
+   Sized and aligned like the old icon font: 1em tall, width from the viewBox. */
+.icon {
+  display: inline-block;
+  height: 1em;
+  width: auto;
+  overflow: visible;
+  vertical-align: -0.125em;
+  fill: currentColor;
+}
+
 /* Respect reduced motion */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

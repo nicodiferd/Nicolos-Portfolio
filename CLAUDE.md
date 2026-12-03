@@ -50,7 +50,7 @@ Light/dark/system theme switching via `data-theme` attribute on `<html>`, persis
 
 #### Key Technologies
 - Static HTML5/CSS3/JavaScript
-- Font Awesome 6.5.1 (CDN)
+- Icons: Font Awesome Free sprite `images/icons-v1.svg` (`<svg class="icon"><use>`)
 - Google Tag Manager for analytics
 - Wrangler (`pages dev`, via npx) for local development
 
