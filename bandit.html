@@ -49,11 +49,17 @@
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="styles/main.css?v=redesign-3">
+  <link rel="stylesheet" href="styles/base/variables.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/base/base.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/navigation.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/hero.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/card.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/effects.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/notifications.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/sections.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/detail.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/main.css?v=redesign-5">
 
   <style>
     /* Bandit page specific styles */
@@ -267,7 +273,7 @@
   <!-- Top bar -->
   <header class="detail-top">
     <div class="container detail-top__bar">
-      <a class="detail-back" href="/#projects"><i class="fas fa-arrow-left"></i> Back to projects</a>
+      <a class="detail-back" href="/#projects"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-left"></use></svg> Back to projects</a>
       <select class="theme-selector" data-theme-selector aria-label="Theme selector">
         <option value="system">System</option>
         <option value="dark">Dark</option>
@@ -310,7 +316,7 @@
       <h2 class="bandit-section__title" data-aos="fade-up">The Problem</h2>
       <div class="card-grid" data-aos="fade-up">
         <div class="bandit-card">
-          <h3><i class="fas fa-dollar-sign" style="margin-right: var(--space-2);"></i> Surge Pricing</h3>
+          <h3><svg class="icon" viewBox="0 0 320 512" aria-hidden="true" focusable="false" style="margin-right: var(--space-2);"><use href="/images/icons-v1.svg#i-dollar-sign"></use></svg> Surge Pricing</h3>
           <p>
             Uber and Lyft prices would 3-4x on weekend nights in a small college town.
             A 5-minute ride could cost $25+. Students were either paying through the nose
@@ -319,7 +325,7 @@
         </div>
 
         <div class="bandit-card">
-          <h3><i class="fas fa-clock" style="margin-right: var(--space-2);"></i> Unreliable Supply</h3>
+          <h3><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false" style="margin-right: var(--space-2);"><use href="/images/icons-v1.svg#i-clock"></use></svg> Unreliable Supply</h3>
           <p>
             SLO isn't a big market for rideshare drivers. Wait times of 20-30 minutes
             were common on busy nights. Sometimes no cars were available at all.
@@ -327,7 +333,7 @@
         </div>
 
         <div class="bandit-card">
-          <h3><i class="fas fa-shield-alt" style="margin-right: var(--space-2);"></i> Safety Gap</h3>
+          <h3><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false" style="margin-right: var(--space-2);"><use href="/images/icons-v1.svg#i-shield-alt"></use></svg> Safety Gap</h3>
           <p>
             The combination of high prices and long waits meant students were driving
             when they shouldn't have been. We wanted to make the responsible choice the easy one.
@@ -360,7 +366,7 @@
 
       <div class="card-grid" style="margin-top: var(--space-8);" data-aos="fade-up">
         <div class="bandit-card">
-          <h3><i class="fas fa-mobile-alt" style="margin-right: var(--space-2);"></i> iOS App</h3>
+          <h3><svg class="icon" viewBox="0 0 384 512" aria-hidden="true" focusable="false" style="margin-right: var(--space-2);"><use href="/images/icons-v1.svg#i-mobile-alt"></use></svg> iOS App</h3>
           <p>
             Native SwiftUI app with real-time ride tracking, scheduling, in-app payments,
             and push notifications. Built for both riders and drivers.
@@ -368,7 +374,7 @@
         </div>
 
         <div class="bandit-card">
-          <h3><i class="fas fa-server" style="margin-right: var(--space-2);"></i> Backend</h3>
+          <h3><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false" style="margin-right: var(--space-2);"><use href="/images/icons-v1.svg#i-server"></use></svg> Backend</h3>
           <p>
             TypeScript/Node.js API with MongoDB, WebSocket connections for live updates,
             Firebase for auth, and Stripe for payment processing.
@@ -376,7 +382,7 @@
         </div>
 
         <div class="bandit-card">
-          <h3><i class="fas fa-globe" style="margin-right: var(--space-2);"></i> Marketing Site</h3>
+          <h3><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false" style="margin-right: var(--space-2);"><use href="/images/icons-v1.svg#i-globe"></use></svg> Marketing Site</h3>
           <p>
             Built the brand identity and public-facing website. Designed to resonate with
             the college demographic. Not corporate, not generic.
@@ -447,7 +453,7 @@
 
       <div class="lessons-grid" data-aos="fade-up">
         <div class="bandit-card">
-          <h3><i class="fas fa-heart" style="margin-right: var(--space-2);"></i> Brand Resonance</h3>
+          <h3><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false" style="margin-right: var(--space-2);"><use href="/images/icons-v1.svg#i-heart"></use></svg> Brand Resonance</h3>
           <p>
             People connected with Bandit as a brand way more than we expected. The identity mattered.
             Students wore the merch and talked about it to friends. That part worked. Building something
@@ -456,7 +462,7 @@
         </div>
 
         <div class="bandit-card">
-          <h3><i class="fas fa-cogs" style="margin-right: var(--space-2);"></i> Operations Complexity</h3>
+          <h3><svg class="icon" viewBox="0 0 640 512" aria-hidden="true" focusable="false" style="margin-right: var(--space-2);"><use href="/images/icons-v1.svg#i-cogs"></use></svg> Operations Complexity</h3>
           <p>
             The tech was the easy part. Managing drivers, insurance, scheduling, customer issues,
             and regulatory compliance: that's where the real complexity lives. Software scales.
@@ -465,7 +471,7 @@
         </div>
 
         <div class="bandit-card">
-          <h3><i class="fas fa-stop-circle" style="margin-right: var(--space-2);"></i> Knowing When to Stop</h3>
+          <h3><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false" style="margin-right: var(--space-2);"><use href="/images/icons-v1.svg#i-stop-circle"></use></svg> Knowing When to Stop</h3>
           <p>
             Closing Bandit wasn't giving up. It was recognizing that the market conditions, our resources,
             and the timing didn't align. Knowing when to stop is as important as knowing when to start.
@@ -476,7 +482,7 @@
 
       <!-- Sobro Note -->
       <div class="sobro-note" data-aos="fade-up">
-        <h3><i class="fas fa-lightbulb" style="margin-right: var(--space-2);"></i> A Brief Note on Sobro</h3>
+        <h3><svg class="icon" viewBox="0 0 384 512" aria-hidden="true" focusable="false" style="margin-right: var(--space-2);"><use href="/images/icons-v1.svg#i-lightbulb"></use></svg> A Brief Note on Sobro</h3>
         <p>
           Before winding down, we explored expanding Bandit into a SaaS platform called Sobro,
           a white-label scheduling and transportation management tool for other small operators.
@@ -491,8 +497,8 @@
   <section class="detail detail--footer">
     <div class="container">
       <nav class="detail__nav">
-        <a href="/homelab"><i class="fas fa-arrow-left"></i> Prev: HomeLab</a>
-        <a href="/zedi">Next: Zedi <i class="fas fa-arrow-right"></i></a>
+        <a href="/homelab"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-left"></use></svg> Prev: HomeLab</a>
+        <a href="/zedi">Next: Zedi <svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-right"></use></svg></a>
       </nav>
     </div>
   </section>
@@ -508,25 +514,25 @@
            rel="noopener noreferrer"
            class="footer__social"
            aria-label="GitHub">
-          <i class="fab fa-github"></i>
+          <svg class="icon" viewBox="0 0 496 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-github"></use></svg>
         </a>
         <a href="https://www.linkedin.com/in/nicolo-diferdinando/"
            target="_blank"
            rel="noopener noreferrer"
            class="footer__social"
            aria-label="LinkedIn">
-          <i class="fab fa-linkedin"></i>
+          <svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-linkedin"></use></svg>
         </a>
         <a href="mailto:nicodiferd@gmail.com"
            class="footer__social"
            aria-label="Email">
-          <i class="fas fa-envelope"></i>
+          <svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-envelope"></use></svg>
         </a>
       </div>
     </div>
   </footer>
 
   <!-- Scripts -->
-  <script type="module" src="js/app.js?v=redesign-3"></script>
+  <script type="module" src="js/app.js?v=redesign-5"></script>
 </body>
 </html>

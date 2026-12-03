@@ -49,11 +49,17 @@
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="styles/main.css?v=redesign-3">
+  <link rel="stylesheet" href="styles/base/variables.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/base/base.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/navigation.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/hero.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/card.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/effects.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/notifications.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/sections.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/components/detail.css?v=redesign-5">
+  <link rel="stylesheet" href="styles/main.css?v=redesign-5">
 
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -373,7 +379,7 @@
       border-radius: var(--radius-md);
     }
 
-    .ai-feature i {
+    .ai-feature .icon {
       color: var(--color-primary);
       font-size: var(--text-lg);
     }
@@ -651,7 +657,7 @@
   <!-- Top bar -->
   <header class="detail-top">
     <div class="container detail-top__bar">
-      <a class="detail-back" href="/#projects"><i class="fas fa-arrow-left"></i> Back to projects</a>
+      <a class="detail-back" href="/#projects"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-left"></use></svg> Back to projects</a>
       <select class="theme-selector" data-theme-selector aria-label="Theme selector">
         <option value="system">System</option>
         <option value="dark">Dark</option>
@@ -672,7 +678,7 @@
         local AI, a network map, and a self-hosted copy of my own software.
       </p>
       <div class="chips"><span class="chip">Proxmox</span><span class="chip">n8n</span><span class="chip">ClickHouse</span><span class="chip">Tailscale</span><span class="chip">Cloudflare</span><span class="chip">llama.cpp</span></div>
-      <p class="detail__status"><i class="fas fa-plug-circle-check"></i> Online &middot; San Diego &middot; since Aug 31, 2026</p>
+      <p class="detail__status"><svg class="icon" viewBox="0 0 576 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-plug-circle-check"></use></svg> Online &middot; San Diego &middot; since Aug 31, 2026</p>
     </div>
   </section>
 
@@ -916,7 +922,7 @@
       <div class="services-grid" data-aos="fade-up">
         <div class="lab-card">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-network-wired"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 640 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-network-wired"></use></svg></div>
             <span class="status-badge status-badge--active">Running</span>
           </div>
           <h3>Tailscale</h3>
@@ -926,7 +932,7 @@
 
         <div class="lab-card">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-project-diagram"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 576 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-project-diagram"></use></svg></div>
             <span class="status-badge status-badge--active">Running</span>
           </div>
           <h3>n8n</h3>
@@ -936,7 +942,7 @@
 
         <div class="lab-card">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-database"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-database"></use></svg></div>
             <span class="status-badge status-badge--active">Running</span>
           </div>
           <h3>ClickHouse</h3>
@@ -946,7 +952,7 @@
 
         <div class="lab-card">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-terminal"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 576 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-terminal"></use></svg></div>
             <span class="status-badge status-badge--active">Running</span>
           </div>
           <h3>Ops VM</h3>
@@ -956,7 +962,7 @@
 
         <div class="lab-card">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-chart-line"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-chart-line"></use></svg></div>
             <span class="status-badge status-badge--active">Running</span>
           </div>
           <h3>DevHost (Zedi)</h3>
@@ -966,7 +972,7 @@
 
         <div class="lab-card">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-box-archive"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-box-archive"></use></svg></div>
             <span class="status-badge status-badge--active">Running</span>
           </div>
           <h3>Proxmox Backup Server</h3>
@@ -976,7 +982,7 @@
 
         <div class="lab-card">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-microchip"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-microchip"></use></svg></div>
             <span class="status-badge status-badge--active">Running</span>
           </div>
           <h3>GPU inference container</h3>
@@ -986,7 +992,7 @@
 
         <div class="lab-card">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-cubes"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 576 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-cubes"></use></svg></div>
             <span class="status-badge status-badge--active">Running</span>
           </div>
           <h3>Minecraft</h3>
@@ -996,7 +1002,7 @@
 
         <div class="lab-card">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-sitemap"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 576 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-sitemap"></use></svg></div>
             <span class="status-badge status-badge--active">Running</span>
           </div>
           <h3>Homelable</h3>
@@ -1006,7 +1012,7 @@
 
         <div class="lab-card">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-home"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 576 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-home"></use></svg></div>
             <span class="status-badge status-badge--active">Online</span>
           </div>
           <h3>Home Assistant Green</h3>
@@ -1019,7 +1025,7 @@
       <div class="services-grid" data-aos="fade-up">
         <div class="lab-card lab-card--parked">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-shield-alt"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-shield-alt"></use></svg></div>
             <span class="status-badge status-badge--inactive">Parked</span>
           </div>
           <h3>Pi-hole</h3>
@@ -1029,7 +1035,7 @@
 
         <div class="lab-card lab-card--parked">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-chart-area"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-chart-area"></use></svg></div>
             <span class="status-badge status-badge--inactive">Parked</span>
           </div>
           <h3>Grafana</h3>
@@ -1039,7 +1045,7 @@
 
         <div class="lab-card lab-card--parked">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-images"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 576 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-images"></use></svg></div>
             <span class="status-badge status-badge--inactive">Parked</span>
           </div>
           <h3>Immich</h3>
@@ -1049,7 +1055,7 @@
 
         <div class="lab-card lab-card--parked">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-folder-open"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 576 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-folder-open"></use></svg></div>
             <span class="status-badge status-badge--inactive">Parked</span>
           </div>
           <h3>Samba Video Share</h3>
@@ -1059,7 +1065,7 @@
 
         <div class="lab-card lab-card--parked">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-chart-bar"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-chart-bar"></use></svg></div>
             <span class="status-badge status-badge--inactive">Parked</span>
           </div>
           <h3>Side-project VM</h3>
@@ -1069,7 +1075,7 @@
 
         <div class="lab-card lab-card--parked">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-baseball"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-baseball"></use></svg></div>
             <span class="status-badge status-badge--inactive">Parked</span>
           </div>
           <h3>Baseball ML</h3>
@@ -1079,7 +1085,7 @@
 
         <div class="lab-card lab-card--parked">
           <div class="lab-card__header">
-            <div class="lab-card__icon"><i class="fas fa-fire"></i></div>
+            <div class="lab-card__icon"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-fire"></use></svg></div>
             <span class="status-badge status-badge--retired">Retired</span>
           </div>
           <h3>pfSense</h3>
@@ -1106,17 +1112,17 @@
 
       <div class="auto-grid" data-aos="fade-up">
         <div class="lab-card">
-          <div class="lab-card__icon"><i class="fas fa-database"></i></div>
+          <div class="lab-card__icon"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-database"></use></svg></div>
           <h3>Telegraf &rarr; ClickHouse</h3>
           <p>Agents on four hosts collect CPU, memory, disk, network and process stats every 10 seconds. Batching cut fleet INSERTs from ~1,155 a minute to ~5 and shrank ClickHouse's own query log from 3.18 GiB to 56 MiB. ClickHouse runs on 4 GB with capped caches (about 900 MiB resident) and is excluded from backups on purpose. Cattle, not a pet.</p>
         </div>
         <div class="lab-card">
-          <div class="lab-card__icon"><i class="fas fa-heartbeat"></i></div>
+          <div class="lab-card__icon"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-heartbeat"></use></svg></div>
           <h3>Heartbeat (Cloudflare Worker)</h3>
           <p>Writes a row every minute from Cloudflare's edge, so every outage since April shows up as a gap in its table, no matter what died inside. The lesson from September: those gaps have to page someone, not sit in a table. That alert is still on the open-issues list.</p>
         </div>
         <div class="lab-card">
-          <div class="lab-card__icon"><i class="fas fa-clock-rotate-left"></i></div>
+          <div class="lab-card__icon"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-clock-rotate-left"></use></svg></div>
           <h3>Baselines</h3>
           <p>Every daily report writes a snapshot row back into ClickHouse, so the next one can compute real 24-hour deltas, spot a gateway that rebooted overnight, and notice a changed public IP. A degraded run doesn't blind the next day's report.</p>
         </div>
@@ -1135,22 +1141,22 @@
 
       <div class="auto-grid auto-grid--pairs" data-aos="fade-up">
         <div class="lab-card">
-          <div class="lab-card__icon"><i class="fas fa-clock"></i></div>
+          <div class="lab-card__icon"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-clock"></use></svg></div>
           <h3>Daily Report &middot; Every Morning</h3>
           <p>Pulls from the Proxmox API, ClickHouse, the UniFi gateway, the ISP modem and a LAN sweep, then posts one phone-sized Discord embed that leads with only what needs me. Every source fails open: a dead dependency becomes a named "couldn't reach" line instead of killing the report. Delivery fails closed, so an undelivered report shows up as an error, never as a green run. Since October it also warns when the Home Assistant box drops off the network.</p>
         </div>
         <div class="lab-card">
-          <div class="lab-card__icon"><i class="fas fa-code-branch"></i></div>
+          <div class="lab-card__icon"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-code-branch"></use></svg></div>
           <h3>Built in Git, Previewed Offline</h3>
           <p>The report workflow is generated by a Python builder that lives in git and deploys over n8n's API, so a UI edit gets overwritten on the next deploy. A preview harness replays real past runs, plus fixtures for every source down, missed backups and hostile device names, and fails if a line won't fit on a phone.</p>
         </div>
         <div class="lab-card">
-          <div class="lab-card__icon"><i class="fas fa-sync-alt"></i></div>
+          <div class="lab-card__icon"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-sync-alt"></use></svg></div>
           <h3>Weekly Patch Run</h3>
           <p>SSHes a 10-host roster, runs each host's own update script, logs the results to ClickHouse, posts them to Discord and reboots what needs it, except the hypervisor and the backup server, which it never reboots.</p>
         </div>
         <div class="lab-card">
-          <div class="lab-card__icon"><i class="fas fa-box-archive"></i></div>
+          <div class="lab-card__icon"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-box-archive"></use></svg></div>
           <h3>Weekly Backups</h3>
           <p>PBS snapshots the VMs, then the containers, then garbage-collects and verifies. The game server and Homelable get their own snapshot-mode jobs, so neither is paused for a backup. A restic repo of the Proxmox and PBS configs lands on the ZFS mirror afterwards, restorable on a laptop with no PBS at all.</p>
         </div>
@@ -1235,10 +1241,10 @@ daily-report · n8n · morning run</pre>
           container now serializes GPU calls, notices the failure, restarts the model server and retries once.
         </p>
         <div class="ai-features">
-          <div class="ai-feature"><i class="fas fa-file-image"></i><span>GLM-OCR 0.9B &middot; ~260 tok/s out</span></div>
-          <div class="ai-feature"><i class="fas fa-code"></i><span>Qwen3-4B &middot; JSON by grammar</span></div>
-          <div class="ai-feature"><i class="fas fa-memory"></i><span>3 models in 8 GB of VRAM</span></div>
-          <div class="ai-feature"><i class="fas fa-receipt"></i><span>89 photos &middot; 20 s mean</span></div>
+          <div class="ai-feature"><svg class="icon" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-file-image"></use></svg><span>GLM-OCR 0.9B &middot; ~260 tok/s out</span></div>
+          <div class="ai-feature"><svg class="icon" viewBox="0 0 640 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-code"></use></svg><span>Qwen3-4B &middot; JSON by grammar</span></div>
+          <div class="ai-feature"><svg class="icon" viewBox="0 0 576 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-memory"></use></svg><span>3 models in 8 GB of VRAM</span></div>
+          <div class="ai-feature"><svg class="icon" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-receipt"></use></svg><span>89 photos &middot; 20 s mean</span></div>
         </div>
         <p>Model settings, throughput numbers and what broke: <a href="/local-llms">Local LLMs field notes</a>.</p>
       </div>
@@ -1381,8 +1387,8 @@ daily-report · n8n · morning run</pre>
   <section class="detail detail--footer">
     <div class="container">
       <nav class="detail__nav">
-        <a href="/flora"><i class="fas fa-arrow-left"></i> Prev: Flora</a>
-        <a href="/bandit">Next: Bandit <i class="fas fa-arrow-right"></i></a>
+        <a href="/flora"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-left"></use></svg> Prev: Flora</a>
+        <a href="/bandit">Next: Bandit <svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-arrow-right"></use></svg></a>
       </nav>
     </div>
   </section>
@@ -1398,26 +1404,26 @@ daily-report · n8n · morning run</pre>
            rel="noopener noreferrer"
            class="footer__social"
            aria-label="GitHub">
-          <i class="fab fa-github"></i>
+          <svg class="icon" viewBox="0 0 496 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-github"></use></svg>
         </a>
         <a href="https://www.linkedin.com/in/nicolo-diferdinando/"
            target="_blank"
            rel="noopener noreferrer"
            class="footer__social"
            aria-label="LinkedIn">
-          <i class="fab fa-linkedin"></i>
+          <svg class="icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-linkedin"></use></svg>
         </a>
         <a href="mailto:nicodiferd@gmail.com"
            class="footer__social"
            aria-label="Email">
-          <i class="fas fa-envelope"></i>
+          <svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="/images/icons-v1.svg#i-envelope"></use></svg>
         </a>
       </div>
     </div>
   </footer>
 
   <!-- Scripts -->
-  <script type="module" src="js/app.js?v=redesign-3"></script>
+  <script type="module" src="js/app.js?v=redesign-5"></script>
 
 </body>
 </html>
